@@ -1,0 +1,45 @@
+# 依赖目录
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# 构建产物
+dist/
+client/dist/
+server/dist/
+
+# 数据文件（文件数据库，包含用户数据，不应提交）
+server/data/
+server/uploads/
+
+# 环境变量（包含密钥，不应提交）
+.env
+.env.local
+.env.production
+server/.env
+client/.env
+
+# 日志文件
+*.log
+npm-debug.log*
+logs/
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
+
+# 旧文件/无关文件
+ai-growth-companion.zip
+ai-growth-companion/
+*.zip

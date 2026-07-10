@@ -1,0 +1,79 @@
+@import './reset.scss';
+
+.page-container {
+  min-height: 100vh;
+  padding-top: $header-height;
+  padding-bottom: calc(#{$tabbar-height} + #{$safe-area-bottom});
+  background-color: $background-color;
+}
+
+.page-content {
+  padding: $spacing-lg;
+}
+
+.section-title {
+  font-size: $font-size-lg;
+  font-weight: 600;
+  color: $text-color;
+  margin-bottom: $spacing-md;
+}
+
+.card-wrapper {
+  @include card;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-lg;
+}
+
+.flex-center {
+  @include flex-center;
+}
+
+.flex-between {
+  @include flex-between;
+}
+
+.text-ellipsis {
+  @include text-ellipsis;
+}
+
+.mt-sm {
+  margin-top: $spacing-sm;
+}
+
+.mt-md {
+  margin-top: $spacing-md;
+}
+
+.mt-lg {
+  margin-top: $spacing-lg;
+}
+
+.mb-sm {
+  margin-bottom: $spacing-sm;
+}
+
+.mb-md {
+  margin-bottom: $spacing-md;
+}
+
+.mb-lg {
+  margin-bottom: $spacing-lg;
+}
+
+:root:root {
+  --van-primary-color: #{$primary-color};
+  --van-success-color: #{$success-color};
+  --van-warning-color: #{$warning-color};
+  --van-danger-color: #{$error-color};
+  --van-text-color: #{$text-color};
+  --van-text-color-2: #{$text-light-color};
+  --van-text-color-3: #{$text-muted-color};
+  --van-background: #{$background-color};
+  --van-background-2: #{$white};
+  --van-border-color: #{$border-color};
+  --van-nav-bar-background: #{$white};
+  --van-nav-bar-title-text-color: #{$text-color};
+  --van-tabbar-background: #{$white};
+  --van-tabbar-item-default-color: #{$text-muted-color};
+  --van-tabbar-item-active-color: #{$primary-color};
+}
